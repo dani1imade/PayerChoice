@@ -69,6 +69,17 @@
 .hero-img {
     width: 40%;
 }
+ /* STYLES FOR WHY PAYERSCHOICE CARD SECTION */
+ .why-pc .container{
+    grid-template-columns: 1fr 1fr 1fr;
+ }
 
+}
+/* STYLES FOR LARGE LAPTOPS 1279PX */
+@media only screen and (min-width: 1279px){
 
+/* STYLES FOR WHY PAYERCHOICE CARD SECTION */
+.why-pc .container {
+ grid-template-columns: 1fr 1fr 1fr 1fr;
+}
 }

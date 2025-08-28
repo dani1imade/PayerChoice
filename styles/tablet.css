@@ -12,6 +12,7 @@
      /* STYLES FOR HOMEPAGE HERO */
     .home-hero .container{
     display: flex;
+    flex-direction: row;
     align-items: center;
     justify-content: space-between;
 }
@@ -54,5 +55,9 @@
     width: 100%;
     height: auto;
 }
+ /* STYLES FOR WHY PAYERSCHOICE CARD SECTION */
+ .why-pc .container{
+    grid-template-columns: 1fr 1fr;
+ }
 
 }
