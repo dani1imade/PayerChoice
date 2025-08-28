@@ -18,7 +18,6 @@
 }
 
 body{
-    max-width: 1440px;
     margin: 0 auto;
 }
 .outer-container{
@@ -49,13 +48,13 @@ a:active{
 button{
     border: none;
     border-radius: 5px;
-    font-size: 18px;
+    font-size: 14px;
     
 }
 
 button a{
     display: block;
-    padding: 16px 30px;
+    padding: 14px 16px;
     text-decoration: none;
     color: inherit;
 }
@@ -83,15 +82,26 @@ button a:hover {
     background-color: var(--brandblue);
     color: var(--white);
 }
+/* Mobile display styles */
 
  header {
+    background-color: black;
         height: 80px;
         width: 100%;
         display: flex;
         justify-content: center;
     
     }
-    
+    header.container{
+        display: flex;
+        align-items: center;
+    }
+    .navigation{
+        display: none;
+    }
+    .logo-bg{
+        display: none;
+    }
     .logo {
         height: 30px;
         width: fit-content;
@@ -99,16 +109,54 @@ button a:hover {
         overflow:visible;
     }
     
+    
     h1,h2,h3,h4,h5,h6 {
         color: var(--black);
         font-family: 'fraunces',sans-serif;
     }
  /* STYLES FOR HOMEPAGE HERO */
     .home-hero{
-        background-color: var(--lightgray);
+    background-color: var(--lightgray);
     height: calc(100vh - 80px);
+    max-height: 750px;
     display: flex;
     justify-content: center;
     align-items: center;
-         
+    
  }
+ .home-hero .container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+ }
+ .copy{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+ }
+ .copy-text{
+    text-align: center;
+ }
+ .copy-text h1{
+    font-size: 28px;
+    line-height: 52px;
+ }
+ .copy-text p{
+    font-size: 14px;
+    line-height: 24px;
+ }
+ .hero-btns{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+
+ }
+ .hero-img{
+    max-width: 90%;
+ }
+ .hero-img img{
+    width: 100%;
+    height: auto;
+ }
+
